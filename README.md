@@ -61,7 +61,7 @@ Download `n8n-workflow.json` from this repository and import it directly into n8
   "report_date": "20151125",
   "code_info": "Lot #: 072915, Exp 10/29/2015",
   "_sourceUrl": "https://api.fda.gov/drug/enforcement.json?limit=20",
-  "_extractedAt": "2026-11-29T14:37:46.759Z"
+  "_extractedAt": "2026-11-29T14:38:46.955Z"
 }
 ```
 
